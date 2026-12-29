@@ -62,7 +62,7 @@
         "z": {
           "cell_size": 4,
           "mode": "interpolate_linear"
-        } 
+        }
       }
     }
   }
