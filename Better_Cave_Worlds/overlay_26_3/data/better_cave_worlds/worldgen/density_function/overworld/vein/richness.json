@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:abs",
+      "input": "better_cave_worlds:overworld/vein/toggle"
+    },
+    "min": 0.4,
+    "max": 0.6
+  },
+  "right": 0.3
+}
