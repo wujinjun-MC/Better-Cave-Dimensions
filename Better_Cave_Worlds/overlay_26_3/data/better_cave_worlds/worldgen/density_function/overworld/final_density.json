@@ -1,0 +1,66 @@
+{
+  "": "Clamp for better barriers",
+  "type": "minecraft:clamp",
+  "min": -0.1,
+  "max": 100,
+  "input": {
+    "type": "minecraft:squeeze",
+    "input": {
+      "type": "minecraft:interpolated",
+      "cell_size_xz": 4,
+      "cell_size_y": 8,
+      "input": {
+        "type": "minecraft:mul",
+        "left": 0.64,
+        "right": {
+          "type": "minecraft:blend_density",
+          "input": {
+            "type": "minecraft:add",
+            "left": 2.5,
+            "right": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "tiling": "clamp_to_edge",
+                "from_coordinate": -72,
+                "to_coordinate": -40,
+                "from_value": 0,
+                "to_value": 1
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": -2.5,
+                "right": {
+                  "type": "minecraft:add",
+                  "left": 0.9375,
+                  "right": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:gradient",
+                      "axis": "y",
+                      "tiling": "clamp_to_edge",
+                      "from_coordinate": 104,
+                      "to_coordinate": 128,
+                      "from_value": 1,
+                      "to_value": 0
+                    },
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": -0.9375,
+                      "right": {
+                        "type": "minecraft:add",
+                        "left": "better_cave_worlds:overworld/util/ocean_terrain_reduction",
+                        "right": "minecraft:nether/base_3d_noise"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

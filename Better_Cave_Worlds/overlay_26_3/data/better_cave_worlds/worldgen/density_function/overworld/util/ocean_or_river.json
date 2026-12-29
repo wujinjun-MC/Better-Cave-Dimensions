@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:range_choice",
+        "input": "better_cave_worlds:overworld/ridges",
+        "min_inclusive": -0.065,
+        "max_exclusive": 0.065,
+        "when_in_range": 1,
+        "when_out_of_range": 0
+      },
+      "right": {
+        "type": "minecraft:range_choice",
+        "input": "better_cave_worlds:overworld/continents",
+        "min_inclusive": -1.04,
+        "max_exclusive": -0.19,
+        "when_in_range": 1,
+        "when_out_of_range": 0
+      }
+    }
+  }
+}
