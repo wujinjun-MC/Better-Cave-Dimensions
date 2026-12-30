@@ -9,11 +9,7 @@
         {
           "type": "minecraft:pillager",
           "weight": 1,
-          "count": {
-            "type": "minecraft:uniform",
-            "min_inclusive": 1,
-            "max_inclusive": 4
-          }
+          "count": 1
         }
       ]
     }

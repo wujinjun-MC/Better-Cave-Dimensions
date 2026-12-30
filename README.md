@@ -4,7 +4,7 @@
 
 Make "Better Cave Worlds" a standalone dimension that does not affect overworld. Based on my [updated port](https://github.com/wujinjun-MC/Better-Cave-Dimensions/tree/Better-Cave-Worlds-updated).
 
-**Version Support:** This branch strictly targets the latest Minecraft version (Currently **26.2**).
+**Version Support:** This branch strictly targets the latest Minecraft version (Currently **26.4**).
 
 ---
 
@@ -38,6 +38,7 @@ Simply go to [releases](https://github.com/wujinjun-MC/Better-Cave-Dimensions/re
 > [!WARNING]
 > Do **not** run `/locate structure` for Bastion Remnant(?) and Ocean Monuments, as it will crash your game/server.
 
+- [x] Abandoned Camp
 - [x] Ancient City
 - [x] Bastion Remnant [^1]
 - [x] Buried Treasure [^2]
@@ -113,7 +114,7 @@ Simply go to [releases](https://github.com/wujinjun-MC/Better-Cave-Dimensions/re
 - Supported Minecraft version: (same as datapack supported version)
 - Features:
     - `$.attributes`
-        1. `gameplay/bed_rule` `can_sleep` = always: Can always sleep to skip night or whole day
+        1. `gameplay/bed_rule` & `gameplay/straw_bed_rule` `can_sleep` = always: Can always sleep to skip night or whole day
         2. `gameplay/piglins_zombify` = false: Piglins will not convert to zombified ones
         3. `gameplay/respawn_anchor_works` = true: Can use respawn anchor to set spawn, without exploading
         4. `gameplay/snow_golem_melts` = false: Snow golem can't take damage by heat
@@ -148,6 +149,8 @@ Simply go to [releases](https://github.com/wujinjun-MC/Better-Cave-Dimensions/re
     5. Pillager Patrol can spawn in all biomes
     6. Wandering Trader can spawn in all biomes
     7. Zombie Siege can spawn in all biomes
+- Note:
+    - Enabling this overlay uses `"replace": true` on several `minecraft` biome tags, so it also affects the vanilla Overworld (intended behavior).
 </details>
 
 #### Compatibility with other resources (Datapacks, Plugins, and more)
@@ -284,8 +287,8 @@ Following the path in [Better-Cave-Dimensions-legacy](https://github.com/wujinju
     - In `$.noise_router`, replace `better_cave_worlds:overworld`->`better_cave_dimensions:cave`
     - Replace other `better_cave_worlds`->`better_cave_dimensions`
     - Find all `biome_is`, replace namespace `minecraft`->`better_cave_dimensions`
-- Adjust/Add `worldgen/configured_feature`
-    - Replace `better_cave_worlds`->`better_cave_dimensions` for `$.config.features[*].feature` and `$.config.default` if `"type": "minecraft:random_selector"`
+- Adjust/Add `worldgen/feature` (renamed from `worldgen/configured_feature` in 26.3+)
+    - Replace `better_cave_worlds`->`better_cave_dimensions` for `$.features[*].feature` and `$.default` if `"type": "minecraft:random_selector"`
 - Adjust/Add `worldgen/placed_feature`
     - Remove redundancy (no diff compared to vanilla)
     - Replace `better_cave_worlds`->`better_cave_dimensions`
@@ -403,7 +406,7 @@ Following the path in [Better-Cave-Dimensions-legacy](https://github.com/wujinju
                     - Prepare vanilla structure .nbt files in a seperate folder (e.g. D:\structures-processing), leaving only "names" in template_pool (currently `pillager_outpost` and `village`).
                     - Usage: `python nbt-text-search-and-replace_namespace.py --dir D:\structures-processing --replace-namespace "minecraft" "better_cave_dimensions" --search-val <val1> --search-val <val2> ...`
                         - Obtain `val*`: Base on `template_pool` root folder, add all file paths without ".json" (e.g. `pillager_outpost/base_plates`) (On Windows, convert backslashes to forward slashes).
-                    - Command (as of 26.2): `python assets/tools/nbt-text-search-and-replace_namespace.py --dir D:\structures-processing --replace-namespace "minecraft" "better_cave_dimensions" --search-val pillager_outpost/base_plates --search-val pillager_outpost/feature_plates --search-val village/desert/streets --search-val village/desert/terminators --search-val village/desert/town_centers --search-val village/desert/zombie/streets --search-val village/desert/zombie/terminators --search-val village/plains/houses --search-val village/plains/streets --search-val village/plains/terminators --search-val village/plains/town_centers --search-val village/plains/zombie/houses --search-val village/plains/zombie/streets --search-val village/savanna/streets --search-val village/savanna/terminators --search-val village/savanna/town_centers --search-val village/savanna/zombie/streets --search-val village/savanna/zombie/terminators --search-val village/snowy/streets --search-val village/snowy/terminators --search-val village/snowy/town_centers --search-val village/snowy/zombie/streets --search-val village/taiga/streets --search-val village/taiga/terminators --search-val village/taiga/town_centers --search-val village/taiga/zombie/streets`
+                    - Command (as of 26.4): `python assets/tools/nbt-text-search-and-replace_namespace.py --dir D:\structures-processing --replace-namespace "minecraft" "better_cave_dimensions" --search-val pillager_outpost/base_plates --search-val pillager_outpost/feature_plates --search-val village/desert/streets --search-val village/desert/terminators --search-val village/desert/town_centers --search-val village/desert/zombie/streets --search-val village/desert/zombie/terminators --search-val village/plains/houses --search-val village/plains/streets --search-val village/plains/terminators --search-val village/plains/town_centers --search-val village/plains/zombie/houses --search-val village/plains/zombie/streets --search-val village/savanna/streets --search-val village/savanna/terminators --search-val village/savanna/town_centers --search-val village/savanna/zombie/streets --search-val village/savanna/zombie/terminators --search-val village/snowy/streets --search-val village/snowy/terminators --search-val village/snowy/town_centers --search-val village/snowy/zombie/streets --search-val village/taiga/streets --search-val village/taiga/terminators --search-val village/taiga/town_centers --search-val village/taiga/zombie/streets`
             - Import all `tags/worldgen/biome` and `tags/worldgen/structure` (place at `Better_Cave_Dimensions/data/minecraft/tags/worldgen/structure`) from vanilla and replace namespace `minecraft`->`better_cave_dimensions`.
                 - If referring to tags (start with `#`), also put related tags in `better_cave_dimensions` namespace
                     - `dolphin_located.json`: Only contains tags (`ocean_ruin` and `shipwreck`). Copy `ocean_ruin.json` and `shipwreck.json` to `better_cave_dimensions` namespace.
@@ -420,8 +423,10 @@ Following the path in [Better-Cave-Dimensions-legacy](https://github.com/wujinju
                 - Adjust `terrain_adaptation`
                     - none: nether_fossil
                     - beard_box: bastion_remnant, desert_pyramid, fortress, igloo, pillager_outpost, village_*
-                - Adjust `step` (change priority of generation)
-                    - top_layer_modification: mineshaft, mineshaft_mesa
+                - Adjust `step` (isolate from vanilla structure decoration steps so vanilla Overworld/Nether/End structure seed indices remain untouched)
+                    - `surface_structures` -> `strongholds`
+                    - `underground_structures` -> `local_modifications` (except `mineshaft` and `mineshaft_mesa` -> `top_layer_modification`)
+                    - `underground_decoration` -> `fluid_springs`
                 - Remove `project_start_to_heightmap`
                 - Adjust `start_height`
                     - Recommended setting:

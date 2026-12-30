@@ -32,7 +32,7 @@
       }
     ],
     "min_format": 129,
-    "max_format": 129
+    "max_format": 999
   },
   "overlays": {
     "entries": [

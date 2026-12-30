@@ -34,7 +34,7 @@
     "minecraft:gameplay/snow_golem_melts": false,
     "minecraft:gameplay/straw_bed_rule": {
       "can_set_spawn": "never",
-      "can_sleep": "when_dark",
+      "can_sleep": "always",
       "destroy_on_leave": true,
       "error_message": {
         "translate": "block.minecraft.bed.no_sleep"
