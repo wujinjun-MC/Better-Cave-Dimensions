@@ -40,10 +40,17 @@
     - [1.21.11](https://www.youtube.com/watch?v=9QuRZOP3Gcw)
     - [26.1.x](https://www.youtube.com/watch?v=4FFFRFIyqIs)
     - [26.2](https://www.youtube.com/watch?v=k53YFmA8Oe0)
+    - [26.3](https://www.youtube.com/watch?v=xJuwhFKn4RY)
+    - [26.4.x](https://www.youtube.com/watch?v=xQUIw9nPx4c)
     - [Tutorial files](https://drive.google.com/drive/folders/17h79rkR0QulQbeR--SPpC5So3vAU_1ga)
 - [Blockbench](https://blockbench.net/): 创建图标的 .bbmodel 模型文件
     - 使用的插件:
         - [Minecraft Title Generator](https://www.blockbench.net/plugins/minecraft_title_generator)
+- AI agents
+    - [x] Codex
+        - 26.3,26.4 updates; [Pull Request #2](https://github.com/wujinjun-MC/Better-Cave-Dimensions/pull/2) review
+    - [ ] Antigravity
+    - [ ] Github Copilot
 
 ### 开发详情
 

@@ -54,6 +54,8 @@
                 - Add support for sulfur caves
                 - For `type=minecraft:biome` condition, if `biome_is` only contain one value, directly `biome_is=""` instead of `biome_is=[""]`
                     - Example: `"biome_is": ["minecraft:wooded_badlands"]` -> `"biome_is": "minecraft:wooded_badlands"`
+- [26.3](https://misode.github.io/versions/?id=26.3&tab=changelog):
+- [26.4](https://misode.github.io/versions/?id=26.4&tab=changelog):
 - Original author (klinbee) forgot to adapt to old updates
     - Some `placed_feature`s contain `{"type": "minecraft:in_square"}, {"type": "minecraft:heightmap", "heightmap": "*"}` in `.placement`. Must be replaced by `{"type": "minecraft:count_on_every_layer", "count": * (default =1)}` or the feature will not be placed.
         - List:
