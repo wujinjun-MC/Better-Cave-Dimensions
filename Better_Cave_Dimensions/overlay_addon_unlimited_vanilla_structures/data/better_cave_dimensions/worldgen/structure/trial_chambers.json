@@ -107,7 +107,7 @@
     }
   },
   "start_pool": "minecraft:trial_chambers/chamber/end",
-  "step": "underground_structures",
+  "step": "local_modifications",
   "terrain_adaptation": "beard_box",
   "use_expansion_hack": true
 }

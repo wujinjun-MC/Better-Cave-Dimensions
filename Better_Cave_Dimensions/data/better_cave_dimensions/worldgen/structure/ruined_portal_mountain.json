@@ -1,7 +1,7 @@
 {
   "type": "minecraft:ruined_portal",
   "biomes": "#better_cave_dimensions:has_structure/ruined_portal_mountain",
-  "step": "surface_structures",
+  "step": "strongholds",
   "spawn_overrides": {},
   "setups": [
     {

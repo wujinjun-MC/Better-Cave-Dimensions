@@ -28,17 +28,23 @@
       "count": 2
     },
     {
-      "type": "minecraft:random_offset",
-      "xz_spread": {
+      "type": "minecraft:offset",
+      "x": {
         "type": "minecraft:trapezoid",
-        "min": -5,
         "max": 5,
+        "min": -5,
         "plateau": 0
       },
-      "y_spread": {
+      "y": {
         "type": "minecraft:trapezoid",
-        "min": -2,
         "max": 2,
+        "min": -2,
+        "plateau": 0
+      },
+      "z": {
+        "type": "minecraft:trapezoid",
+        "max": 5,
+        "min": -5,
         "plateau": 0
       }
     },
@@ -48,7 +54,11 @@
       "max_steps": 6,
       "target_condition": {
         "type": "minecraft:has_sturdy_face",
-        "offset": [0, -1, 0],
+        "offset": [
+          0,
+          -1,
+          0
+        ],
         "direction": "up"
       },
       "allowed_search_condition": {

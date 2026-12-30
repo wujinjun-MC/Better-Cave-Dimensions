@@ -31,8 +31,8 @@
         "color": "#ffbbbb"
       }
     ],
-    "min_format": 107,
-    "max_format": 999
+    "min_format": 129,
+    "max_format": 129
   },
   "overlays": {
     "entries": [

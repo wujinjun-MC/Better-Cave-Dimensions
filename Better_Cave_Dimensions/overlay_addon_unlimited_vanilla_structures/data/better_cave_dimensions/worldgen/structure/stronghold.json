@@ -2,6 +2,6 @@
   "type": "minecraft:stronghold",
   "biomes": "#better_cave_dimensions:all_biome",
   "spawn_overrides": {},
-  "step": "surface_structures",
+  "step": "strongholds",
   "terrain_adaptation": "beard_box"
 }

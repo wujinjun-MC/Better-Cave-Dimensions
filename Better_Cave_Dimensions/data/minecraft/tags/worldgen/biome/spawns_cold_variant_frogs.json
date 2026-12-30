@@ -12,6 +12,7 @@
     "better_cave_dimensions:frozen_river",
     "better_cave_dimensions:snowy_taiga",
     "better_cave_dimensions:snowy_beach",
-    "#better_cave_dimensions:is_end"
+    "#better_cave_dimensions:is_end",
+    "better_cave_dimensions:ice_caves"
   ]
 }

@@ -5,5 +5,5 @@
   "cluster_probability": 0.9,
   "large_probability": 0.3,
   "spawn_overrides": {},
-  "step": "surface_structures"
+  "step": "strongholds"
 }

@@ -8,7 +8,7 @@
     "absolute": 33
   },
   "start_pool": "minecraft:bastion/starts",
-  "step": "surface_structures",
+  "step": "strongholds",
   "terrain_adaptation": "beard_box",
   "use_expansion_hack": false
 }

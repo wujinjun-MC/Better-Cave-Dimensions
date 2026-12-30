@@ -14,7 +14,7 @@
     }
   },
   "start_pool": "minecraft:bastion/starts",
-  "step": "surface_structures",
+  "step": "strongholds",
   "terrain_adaptation": "encapsulate",
   "use_expansion_hack": true
 }

@@ -11,5 +11,5 @@
     }
   },
   "spawn_overrides": {},
-  "step": "underground_decoration"
+  "step": "fluid_springs"
 }

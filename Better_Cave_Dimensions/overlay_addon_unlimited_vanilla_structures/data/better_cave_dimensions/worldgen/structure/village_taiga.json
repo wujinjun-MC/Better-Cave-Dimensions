@@ -14,7 +14,7 @@
     }
   },
   "start_pool": "better_cave_dimensions:village/taiga/town_centers",
-  "step": "surface_structures",
+  "step": "strongholds",
   "terrain_adaptation": "beard_box",
   "use_expansion_hack": true
 }

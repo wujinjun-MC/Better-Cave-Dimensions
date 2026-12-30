@@ -1,7 +1,7 @@
 {
   "type": "minecraft:jigsaw",
   "biomes": "#better_cave_dimensions:all_biome",
-  "step": "underground_structures",
+  "step": "local_modifications",
   "spawn_overrides": {},
   "terrain_adaptation": "beard_box",
   "start_pool": "minecraft:trail_ruins/tower",

@@ -19,10 +19,10 @@
     "when_in_range": 0.8,
     "when_out_of_range": {
       "type": "minecraft:add",
-      "argument1": 0.3,
-      "argument2": {
+      "left": 0.3,
+      "right": {
         "type": "minecraft:abs",
-        "argument": {
+        "input": {
           "type": "minecraft:noise",
           "noise": "minecraft:aquifer_fluid_level_floodedness",
           "xz_scale": 1,

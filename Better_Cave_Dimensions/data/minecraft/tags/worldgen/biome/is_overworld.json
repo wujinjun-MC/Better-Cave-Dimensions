@@ -42,6 +42,7 @@
     "better_cave_dimensions:frozen_river",
     "better_cave_dimensions:river",
     "better_cave_dimensions:ice_spikes",
+    "better_cave_dimensions:dappled_forest",
     "better_cave_dimensions:old_growth_pine_taiga",
     "better_cave_dimensions:sunflower_plains",
     "better_cave_dimensions:old_growth_birch_forest",
@@ -54,6 +55,7 @@
     "better_cave_dimensions:dripstone_caves",
     "better_cave_dimensions:lush_caves",
     "better_cave_dimensions:sulfur_caves",
-    "better_cave_dimensions:deep_dark"
+    "better_cave_dimensions:deep_dark",
+    "better_cave_dimensions:ice_caves"
   ]
 }
