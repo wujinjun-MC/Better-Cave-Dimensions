@@ -15,6 +15,6 @@
   },
   "start_pool": "minecraft:bastion/starts",
   "step": "strongholds",
-  "terrain_adaptation": "encapsulate",
+  "terrain_adaptation": "beard_box",
   "use_expansion_hack": true
 }
